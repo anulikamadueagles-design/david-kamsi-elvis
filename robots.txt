@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://anulikamadueagles-design.github.io/david-kamsi-elvis/sitemap.xml
